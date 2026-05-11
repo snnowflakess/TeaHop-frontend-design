@@ -1,0 +1,1132 @@
+/* =========================================================
+   RESET
+========================================================= */
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  font-family:'Poppins',sans-serif;
+  overflow-x:hidden;
+  color:#2b1b12;
+
+  transition:
+  background 1.3s ease,
+  color 0.8s ease;
+
+  position:relative;
+}
+
+/* =========================================================
+   THEMES
+========================================================= */
+
+.theme-0{
+  background:
+  linear-gradient(135deg,#fff4eb,#f5c7a9,#e6a57e);
+}
+
+.theme-1{
+  background:
+  linear-gradient(135deg,#dff8e8,#9fe0b5,#63c98d);
+}
+
+.theme-2{
+  background:
+  linear-gradient(135deg,#fce8ff,#ddb4ff,#c48cff);
+}
+
+.theme-3{
+  background:
+  linear-gradient(135deg,#ffe5ea,#ff9db1,#ff6b8f);
+}
+
+/* =========================================================
+   SCROLLBAR
+========================================================= */
+
+::-webkit-scrollbar{
+  width:10px;
+}
+
+::-webkit-scrollbar-thumb{
+  background:#8b5e3c;
+  border-radius:20px;
+}
+
+::-webkit-scrollbar-track{
+  background:#ffffff;
+}
+
+/* =========================================================
+   LOADER
+========================================================= */
+
+.loader{
+  position:fixed;
+  inset:0;
+  background:white;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  z-index:99999;
+  transition:0.8s ease;
+}
+
+.loader.hide-loader{
+  opacity:0;
+  visibility:hidden;
+}
+
+.loader-logo{
+  font-size:5rem;
+  font-weight:800;
+  color:#8b5e3c;
+  letter-spacing:5px;
+}
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+.header{
+  width:100%;
+  position:fixed;
+  top:0;
+  left:0;
+  z-index:1000;
+  padding:22px 8%;
+  transition:0.4s ease;
+}
+
+.header.scrolled{
+  background:rgba(255,255,255,0.35);
+  backdrop-filter:blur(20px);
+  box-shadow:0 10px 30px rgba(0,0,0,0.05);
+}
+
+/* =========================================================
+   NAVBAR
+========================================================= */
+
+.navbar{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.logo{
+  display:flex;
+  align-items:center;
+  font-size:2rem;
+  cursor:pointer;
+  user-select:none;
+}
+
+.logo .tea{
+  font-weight:300;
+  color:#8b5e3c;
+}
+
+.logo .hop{
+  font-weight:800;
+  color:#2b1b12;
+}
+
+.nav-links{
+  display:flex;
+  align-items:center;
+  gap:38px;
+  list-style:none;
+}
+
+.nav-links a{
+  text-decoration:none;
+  color:#2b1b12;
+  font-weight:500;
+  position:relative;
+  transition:0.3s ease;
+}
+
+.nav-links a::after{
+  content:"";
+  position:absolute;
+  left:0;
+  bottom:-6px;
+  width:0%;
+  height:2px;
+  background:#8b5e3c;
+  transition:0.3s ease;
+}
+
+.nav-links a:hover{
+  color:#8b5e3c;
+}
+
+.nav-links a:hover::after{
+  width:100%;
+}
+
+/* =========================================================
+   DROPDOWN
+========================================================= */
+
+.dropdown{
+  position:relative;
+}
+
+.dropdown-menu{
+  position:absolute;
+  top:50px;
+  left:0;
+  width:220px;
+  padding:20px;
+  border-radius:24px;
+  background:rgba(255,255,255,0.5);
+  backdrop-filter:blur(20px);
+  display:none;
+  flex-direction:column;
+  gap:14px;
+  box-shadow:0 20px 40px rgba(0,0,0,0.08);
+}
+
+.dropdown:hover .dropdown-menu{
+  display:flex;
+}
+
+/* =========================================================
+   NAV BUTTON
+========================================================= */
+
+.nav-btn{
+  border:none;
+  padding:14px 28px;
+  border-radius:50px;
+  background:linear-gradient(135deg,#8b5e3c,#d4a373);
+  color:white;
+  font-weight:600;
+  cursor:pointer;
+  transition:0.35s ease;
+}
+
+.nav-btn:hover{
+  transform:translateY(-4px);
+  box-shadow:0 14px 25px rgba(139,94,60,0.2);
+}
+
+/* =========================================================
+   HAMBURGER
+========================================================= */
+
+.hamburger{
+  display:none;
+  font-size:1.7rem;
+  cursor:pointer;
+  color:#2b1b12;
+}
+
+/* =========================================================
+   HERO SECTION
+========================================================= */
+
+.hero-section{
+  min-height:100vh;
+  position:relative;
+  overflow:hidden;
+}
+
+/* =========================================================
+   BLURS
+========================================================= */
+
+.blur-circle{
+  position:absolute;
+  border-radius:50%;
+  filter:blur(120px);
+  z-index:0;
+}
+
+.blur-circle.one{
+  width:350px;
+  height:350px;
+  background:#ffb98d;
+  left:-120px;
+  top:10%;
+  opacity:0.4;
+}
+
+.blur-circle.two{
+  width:400px;
+  height:400px;
+  background:#ffd9c2;
+  right:-120px;
+  bottom:10%;
+  opacity:0.45;
+}
+
+/* =========================================================
+   PARTICLES
+========================================================= */
+
+.particles span{
+  position:absolute;
+  width:14px;
+  height:14px;
+  border-radius:50%;
+  background:rgba(255,255,255,0.55);
+  animation:floatParticle 8s ease-in-out infinite;
+}
+
+.particles span:nth-child(1){
+  top:18%;
+  left:12%;
+}
+
+.particles span:nth-child(2){
+  top:30%;
+  right:18%;
+}
+
+.particles span:nth-child(3){
+  bottom:18%;
+  left:28%;
+}
+
+.particles span:nth-child(4){
+  bottom:15%;
+  right:15%;
+}
+
+.particles span:nth-child(5){
+  top:60%;
+  left:55%;
+}
+
+@keyframes floatParticle{
+
+  0%{
+    transform:translateY(0);
+  }
+
+  50%{
+    transform:translateY(-25px);
+  }
+
+  100%{
+    transform:translateY(0);
+  }
+
+}
+
+/* =========================================================
+   SIDE TEXT
+========================================================= */
+
+.side-text{
+  position:absolute;
+  top:50%;
+  left:20px;
+  transform:translateY(-50%);
+}
+
+.side-text span{
+  writing-mode:vertical-rl;
+  transform:rotate(180deg);
+  font-size:7rem;
+  font-weight:800;
+  color:rgba(43,27,18,0.05);
+  letter-spacing:12px;
+}
+
+/* =========================================================
+   MAIN CONTENT
+========================================================= */
+
+.content{
+  width:90%;
+  min-height:100vh;
+  margin:auto;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:40px;
+  position:relative;
+  z-index:2;
+}
+
+/* =========================================================
+   LEFT CONTENT
+========================================================= */
+
+.left{
+  width:45%;
+}
+
+.small-tag{
+  display:inline-block;
+  padding:12px 22px;
+  border-radius:40px;
+  background:rgba(255,255,255,0.35);
+  backdrop-filter:blur(20px);
+  color:#8b5e3c;
+  font-size:12px;
+  letter-spacing:2px;
+  font-weight:600;
+  margin-bottom:25px;
+}
+
+.left h1{
+  font-size:6rem;
+  line-height:1;
+  margin-bottom:24px;
+  color:#2b1b12;
+}
+
+.left p{
+  color:#5d4637;
+  line-height:1.8;
+  font-size:1.05rem;
+}
+
+/* =========================================================
+   INFO BOX
+========================================================= */
+
+.info-box{
+  margin-top:40px;
+}
+
+#tag{
+  display:inline-block;
+  padding:10px 18px;
+  background:#2b1b12;
+  color:white;
+  border-radius:40px;
+  font-size:12px;
+  letter-spacing:2px;
+  margin-bottom:16px;
+}
+
+#subtitle{
+  font-size:2rem;
+  margin-bottom:15px;
+  color:#2b1b12;
+}
+
+#extra{
+  max-width:500px;
+}
+
+/* =========================================================
+   BUTTONS
+========================================================= */
+
+.buttons{
+  display:flex;
+  gap:18px;
+  margin-top:40px;
+}
+
+.buttons button{
+  border:none;
+  padding:16px 32px;
+  border-radius:50px;
+  cursor:pointer;
+  font-weight:600;
+  transition:0.35s ease;
+}
+
+.explore-btn{
+  background:#2b1b12;
+  color:white;
+}
+
+.menu-btn{
+  background:rgba(255,255,255,0.35);
+  backdrop-filter:blur(20px);
+  color:#2b1b12;
+}
+
+.buttons button:hover{
+  transform:translateY(-5px);
+}
+
+/* =========================================================
+   RIGHT SIDE
+========================================================= */
+
+.right{
+  width:50%;
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  position:relative;
+}
+
+/* =========================================================
+   GLOW
+========================================================= */
+
+.glow{
+  position:absolute;
+  width:520px;
+  height:520px;
+  border-radius:50%;
+  background:rgba(255,255,255,0.55);
+  filter:blur(120px);
+  animation:glowPulse 5s ease-in-out infinite;
+}
+
+@keyframes glowPulse{
+
+  0%{
+    transform:scale(1);
+    opacity:0.5;
+  }
+
+  50%{
+    transform:scale(1.08);
+    opacity:0.75;
+  }
+
+  100%{
+    transform:scale(1);
+    opacity:0.5;
+  }
+
+}
+
+/* =========================================================
+   ROTATING SLIDER
+========================================================= */
+
+.slider{
+  position:relative;
+  width:650px;
+  height:650px;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  perspective:2000px;
+  transform-style:preserve-3d;
+  z-index:5;
+}
+
+/* =========================================================
+   PRODUCTS
+========================================================= */
+
+.product{
+  position:absolute;
+  width:360px;
+  height:360px;
+  opacity:0;
+
+  transition:
+  transform 1.2s cubic-bezier(0.22,1,0.36,1),
+  opacity 1s ease,
+  filter 1s ease;
+
+  will-change:transform;
+  transform-style:preserve-3d;
+}
+
+/* IMAGE */
+
+.product img{
+  width:100%;
+  height:100%;
+  object-fit:contain;
+
+  filter:
+  drop-shadow(0 40px 50px rgba(0,0,0,0.2));
+
+  transition:
+  transform 1.2s ease;
+}
+
+/* ACTIVE */
+
+/* ACTIVE */
+
+.product.active{
+  opacity:1;
+  z-index:5;
+
+  transform:
+  translateX(0)
+  scale(1.18)
+  translateY(-10px)
+  rotateY(0deg)
+  translateZ(180px);
+
+  filter:none;
+}
+
+/* LEFT */
+
+.product.left{
+  opacity:0.35;
+  z-index:2;
+
+  transform:
+  translateX(-280px)
+  scale(0.72)
+  rotateY(35deg);
+
+  filter:blur(2px);
+}
+
+.product.right{
+  opacity:0.35;
+  z-index:2;
+
+  transform:
+  translateX(280px)
+  scale(0.72)
+  rotateY(-35deg);
+
+  filter:blur(2px);
+}
+
+/* HIDDEN */
+
+.product.hidden{
+  opacity:0;
+  z-index:0;
+  transform:
+  scale(0.3)
+  translateZ(-300px);
+}
+
+/* =========================================================
+   FLOATING ANIMATION
+========================================================= */
+
+.product.active img{
+  animation:
+  productFloat 4s ease-in-out infinite;
+}
+
+
+
+@keyframes productFloat{
+
+  0%{
+    translate:0 0;
+  }
+
+  50%{
+    translate:0 -18px;
+  }
+
+  100%{
+    translate:0 0;
+  }
+
+}
+
+/* =========================================================
+   CONTROLS
+========================================================= */
+
+.controls{
+  position:absolute;
+  left:50%;
+  bottom:50px;
+  transform:translateX(-50%);
+  display:flex;
+  gap:18px;
+  z-index:10;
+}
+
+.controls button{
+  width:65px;
+  height:65px;
+  border:none;
+  border-radius:50%;
+  background:rgba(255,255,255,0.35);
+  backdrop-filter:blur(20px);
+  color:#2b1b12;
+  font-size:1.1rem;
+  cursor:pointer;
+  transition:0.3s ease;
+}
+
+.controls button:hover{
+  background:white;
+  transform:scale(1.08);
+}
+
+/* =========================================================
+   BOTTOM TEXT
+========================================================= */
+
+.bottom-text{
+  position:absolute;
+  width:100%;
+  bottom:20px;
+  text-align:center;
+}
+
+.bottom-text span{
+  font-size:11px;
+  letter-spacing:4px;
+  color:#8b5e3c;
+}
+
+/* =========================================================
+   COMMON SECTION
+========================================================= */
+
+section{
+  position:relative;
+}
+
+.section-title{
+  text-align:center;
+  margin-bottom:70px;
+}
+
+.section-title h2{
+  font-size:3.2rem;
+  margin-bottom:12px;
+  color:#2b1b12;
+}
+
+.section-title p{
+  color:#6d5647;
+}
+
+/* =========================================================
+   STATS
+========================================================= */
+
+.stats-section,
+.products,
+.features,
+.testimonials,
+.cta-section{
+  padding:100px 8%;
+}
+
+.stats-container,
+.product-container,
+.feature-container,
+.testimonial-container{
+  display:grid;
+  gap:28px;
+}
+
+.stats-container{
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+}
+
+.product-container{
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+}
+
+.feature-container{
+  grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+}
+
+.testimonial-container{
+  grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+}
+
+/* =========================================================
+   GLASS CARDS
+========================================================= */
+
+.stat-box,
+.product-card,
+.feature-card,
+.testimonial-card{
+  background:rgba(255,255,255,0.3);
+  backdrop-filter:blur(18px);
+  border:1px solid rgba(255,255,255,0.4);
+  border-radius:30px;
+  transition:0.35s ease;
+}
+
+.stat-box:hover,
+.product-card:hover,
+.feature-card:hover,
+.testimonial-card:hover{
+  transform:translateY(-10px);
+}
+
+/* =========================================================
+   STATS
+========================================================= */
+
+.stat-box{
+  padding:40px;
+  text-align:center;
+}
+
+.stat-box h2{
+  font-size:3rem;
+  color:#2b1b12;
+}
+
+.stat-box p{
+  color:#6d5647;
+  margin-top:10px;
+}
+
+/* =========================================================
+   PRODUCT CARDS
+========================================================= */
+
+.product-card{
+  overflow:hidden;
+}
+
+.product-card img{
+  width:100%;
+  height:300px;
+  object-fit:cover;
+}
+
+.product-info{
+  padding:25px;
+}
+
+.product-info h3{
+  font-size:1.5rem;
+  color:#2b1b12;
+  margin-bottom:10px;
+}
+
+.product-info p{
+  color:#6d5647;
+  line-height:1.7;
+  margin-bottom:18px;
+}
+
+.product-info button{
+  border:none;
+  padding:12px 24px;
+  border-radius:40px;
+  background:linear-gradient(135deg,#8b5e3c,#d4a373);
+  color:white;
+  cursor:pointer;
+}
+
+/* =========================================================
+   FEATURES
+========================================================= */
+
+.feature-card{
+  padding:40px 30px;
+  text-align:center;
+}
+
+.feature-card i{
+  font-size:3rem;
+  color:#8b5e3c;
+  margin-bottom:20px;
+}
+
+.feature-card h3{
+  margin-bottom:14px;
+}
+
+.feature-card p{
+  line-height:1.7;
+  color:#6d5647;
+}
+
+/* =========================================================
+   TESTIMONIALS
+========================================================= */
+
+.testimonial-card{
+  padding:40px;
+}
+
+.testimonial-card p{
+  line-height:1.8;
+  color:#6d5647;
+  margin-bottom:18px;
+}
+
+.testimonial-card h4{
+  color:#2b1b12;
+}
+
+/* =========================================================
+   CTA
+========================================================= */
+
+.cta-content{
+  padding:80px 40px;
+  border-radius:40px;
+  text-align:center;
+  background:rgba(255,255,255,0.28);
+  backdrop-filter:blur(18px);
+  border:1px solid rgba(255,255,255,0.4);
+}
+
+.cta-content h2{
+  font-size:3rem;
+  margin-bottom:18px;
+  color:#2b1b12;
+}
+
+.cta-content p{
+  color:#6d5647;
+  margin-bottom:30px;
+}
+
+.cta-content button{
+  border:none;
+  padding:16px 32px;
+  border-radius:50px;
+  background:linear-gradient(135deg,#8b5e3c,#d4a373);
+  color:white;
+  font-weight:600;
+  cursor:pointer;
+}
+
+/* =========================================================
+   FOOTER
+========================================================= */
+
+.footer{
+  padding:70px 8%;
+  border-top:1px solid rgba(255,255,255,0.35);
+}
+
+.footer-content{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  text-align:center;
+  gap:25px;
+}
+
+.footer-logo{
+  font-size:2rem;
+}
+
+.footer-links{
+  display:flex;
+  flex-wrap:wrap;
+  gap:20px;
+}
+
+.footer-links a{
+  text-decoration:none;
+  color:#6d5647;
+}
+
+.social-icons{
+  display:flex;
+  gap:16px;
+}
+
+.social-icons a{
+  width:48px;
+  height:48px;
+  border-radius:50%;
+  background:rgba(255,255,255,0.35);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  text-decoration:none;
+  color:#2b1b12;
+  transition:0.3s ease;
+}
+
+.social-icons a:hover{
+  transform:translateY(-5px);
+  background:white;
+}
+
+.copyright{
+  color:#6d5647;
+}
+
+/* =========================================================
+   RIPPLE
+========================================================= */
+
+button{
+  overflow:hidden;
+  position:relative;
+}
+
+.ripple{
+  position:absolute;
+  border-radius:50%;
+  background:rgba(255,255,255,0.4);
+  transform:translate(-50%,-50%);
+  animation:rippleEffect 0.6s linear;
+}
+
+@keyframes rippleEffect{
+
+  from{
+    width:0;
+    height:0;
+    opacity:1;
+  }
+
+  to{
+    width:300px;
+    height:300px;
+    opacity:0;
+  }
+
+}
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media(max-width:1100px){
+
+  .content{
+    flex-direction:column;
+    justify-content:center;
+    text-align:center;
+    padding-top:140px;
+  }
+
+  .left,
+  .right{
+    width:100%;
+  }
+
+  .right{
+    height:700px;
+  }
+
+  .buttons{
+    justify-content:center;
+  }
+
+  #extra{
+    margin:auto;
+  }
+
+  .slider{
+    width:480px;
+    height:480px;
+  }
+
+  .product{
+    width:260px;
+    height:260px;
+  }
+
+  .left h1{
+    font-size:4.5rem;
+  }
+
+}
+
+@media(max-width:900px){
+
+  .nav-links{
+    position:absolute;
+    top:90px;
+    right:-100%;
+    width:280px;
+    padding:35px;
+    border-radius:30px;
+    flex-direction:column;
+    background:rgba(255,255,255,0.45);
+    backdrop-filter:blur(20px);
+    transition:0.4s ease;
+  }
+
+  .nav-links.active{
+    right:8%;
+  }
+
+  .hamburger{
+    display:block;
+  }
+
+  .nav-btn{
+    display:none;
+  }
+
+  .dropdown-menu{
+    position:static;
+    margin-top:14px;
+  }
+
+  .side-text{
+    display:none;
+  }
+
+}
+
+@media(max-width:650px){
+
+  .left h1{
+    font-size:3.2rem;
+  }
+
+  .section-title h2{
+    font-size:2.3rem;
+  }
+
+  .cta-content h2{
+    font-size:2rem;
+  }
+
+  .slider{
+    width:320px;
+    height:320px;
+  }
+
+  .product{
+    width:210px;
+    height:210px;
+  }
+
+  .product.left{
+    transform:
+    translateX(-100px)
+    scale(0.7)
+    rotateY(25deg);
+  }
+
+  .product.right{
+    transform:
+    translateX(100px)
+    scale(0.7)
+    rotateY(-25deg);
+  }
+
+  .controls{
+    bottom:30px;
+  }
+
+  .controls button{
+    width:55px;
+    height:55px;
+  }
+
+  .bottom-text{
+    display:none;
+  }
+
+  .buttons{
+    flex-direction:column;
+  }
+
+}

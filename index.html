@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>TeaHop Premium Coffee</title>
+
+  <!-- GOOGLE FONT -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- FONT AWESOME -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+  >
+
+  <!-- CSS -->
+<link rel="stylesheet" href="style.css">
+
+<!-- GSAP -->
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  
+
+</head>
+
+<body class="theme-0">
+
+  <!-- ========================= -->
+  <!-- HEADER -->
+  <!-- ========================= -->
+
+  <header class="header">
+
+    <nav class="navbar">
+
+      <!-- LOGO -->
+
+      <div class="logo">
+
+        <span class="tea">Tea</span>
+        <span class="hop">Hop</span>
+
+      </div>
+
+      <!-- NAVIGATION -->
+
+      <ul class="nav-links">
+
+        <li>
+          <a href="#">Home</a>
+        </li>
+
+        <li>
+          <a href="#">Products</a>
+        </li>
+
+        <li class="dropdown">
+
+          <a href="#">
+            Services
+            <i class="fa-solid fa-chevron-down"></i>
+          </a>
+
+          <ul class="dropdown-menu">
+
+            <li>
+              <a href="#">Cold Coffee</a>
+            </li>
+
+            <li>
+              <a href="#">Premium Brew</a>
+            </li>
+
+            <li>
+              <a href="#">Subscriptions</a>
+            </li>
+
+          </ul>
+
+        </li>
+
+        <li>
+          <a href="#">Features</a>
+        </li>
+
+        <li>
+          <a href="#">Contact</a>
+        </li>
+
+      </ul>
+
+      <!-- BUTTON -->
+
+      <button class="nav-btn">
+        Explore Menu
+      </button>
+
+      <!-- MOBILE -->
+
+      <div class="hamburger">
+
+        <i class="fa-solid fa-bars"></i>
+
+      </div>
+
+    </nav>
+
+  </header>
+
+  <!-- ========================= -->
+  <!-- HERO SECTION -->
+  <!-- ========================= -->
+
+  <section class="hero-section">
+
+    <!-- BLUR EFFECT -->
+
+    <div class="blur-circle one"></div>
+    <div class="blur-circle two"></div>
+
+    <!-- SIDE TEXT -->
+
+    <div class="side-text">
+
+      <span>TEAHOP</span>
+
+    </div>
+
+    <!-- MAIN CONTENT -->
+
+    <div class="content">
+
+      <!-- ========================= -->
+      <!-- LEFT CONTENT -->
+      <!-- ========================= -->
+
+      <div class="left">
+
+        <span class="small-tag">
+          PREMIUM COLD BREW EXPERIENCE
+        </span>
+
+        <!-- PRODUCT TITLE -->
+
+        <h1 id="title">
+          Hazelnut Bliss
+        </h1>
+
+        <!-- PRODUCT DESCRIPTION -->
+
+        <p id="description">
+
+          Smooth creamy cold coffee infused with roasted hazelnut
+          notes and a luxurious aromatic finish crafted for summer.
+
+        </p>
+
+        <!-- EXTRA INFO -->
+
+        <div class="info-box">
+
+          <span id="tag">
+            NEW RELEASE
+          </span>
+
+          <h3 id="subtitle">
+            Crafted For Summer Vibes
+          </h3>
+
+          <p id="extra">
+
+            Premium handcrafted cold brews blended with smooth
+            textures and refreshing coffee experiences.
+
+          </p>
+
+        </div>
+
+        <!-- BUTTONS -->
+
+        <div class="buttons">
+
+          <button class="explore-btn">
+            Explore Flavor
+          </button>
+
+          <button class="menu-btn">
+            View Menu
+          </button>
+
+        </div>
+
+      </div>
+
+      <!-- ========================= -->
+      <!-- RIGHT CONTENT -->
+      <!-- ========================= -->
+
+      <div class="right">
+
+        <!-- GLOW -->
+
+        <div class="glow"></div>
+
+        <!-- ROTATING SLIDER -->
+
+        <div class="slider">
+
+          <!-- PRODUCT 1 -->
+
+          <div class="product active">
+
+            <img
+              src="images/coffee1.png"
+              alt="Hazelnut Bliss"
+            >
+
+          </div>
+
+          <!-- PRODUCT 2 -->
+
+          <div class="product right">
+
+            <img
+              src="images/coffee2.png"
+              alt="Mint Mocha"
+            >
+
+          </div>
+
+          <!-- PRODUCT 3 -->
+
+          <div class="product hidden">
+
+            <img
+              src="images/coffee3.png"
+              alt="Berry Latte"
+            >
+
+          </div>
+
+          <!-- PRODUCT 4 -->
+
+          <div class="product left">
+
+            <img
+              src="images/coffee4.png"
+              alt="Cherry Espresso"
+            >
+
+          </div>
+
+        </div>
+
+        <!-- CONTROLS -->
+
+        <div class="controls">
+
+          <button id="prev">
+
+            <i class="fa-solid fa-arrow-left"></i>
+
+          </button>
+
+          <button id="next">
+
+            <i class="fa-solid fa-arrow-right"></i>
+
+          </button>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- BOTTOM TEXT -->
+
+    <div class="bottom-text">
+
+      <span>
+
+        PREMIUM SUMMER BREWS • COLD COFFEE EXPERIENCE • ICED SIGNATURE FLAVOURS
+
+      </span>
+
+    </div>
+
+  </section>
+
+  <!-- ========================= -->
+  <!-- PRODUCTS SECTION -->
+  <!-- ========================= -->
+
+  <section class="products-section">
+
+    <div class="section-title">
+
+      <h2>
+        Trending Flavours
+      </h2>
+
+      <p>
+        Discover handcrafted premium summer brews.
+      </p>
+
+    </div>
+
+    <!-- PRODUCT CARDS -->
+
+    <div class="product-container">
+
+      <!-- CARD 1 -->
+
+      <div class="product-card">
+
+        <img
+          src="images/coffee1.png"
+          alt="Hazelnut Bliss"
+        >
+
+        <div class="product-info">
+
+          <h3>Hazelnut Bliss</h3>
+
+          <p>
+            Smooth creamy coffee with roasted hazelnut textures.
+          </p>
+
+          <button>
+            Explore
+          </button>
+
+        </div>
+
+      </div>
+
+      <!-- CARD 2 -->
+
+      <div class="product-card">
+
+        <img
+          src="images/coffee2.png"
+          alt="Mint Mocha"
+        >
+
+        <div class="product-info">
+
+          <h3>Mint Mocha</h3>
+
+          <p>
+            Refreshing mint coffee layered with chilled mocha cream.
+          </p>
+
+          <button>
+            Discover
+          </button>
+
+        </div>
+
+      </div>
+
+      <!-- CARD 3 -->
+
+      <div class="product-card">
+
+        <img
+          src="images/coffee3.png"
+          alt="Berry Latte"
+        >
+
+        <div class="product-info">
+
+          <h3>Berry Latte</h3>
+
+          <p>
+            Sweet berry flavors blended into silky iced espresso.
+          </p>
+
+          <button>
+            Try Now
+          </button>
+
+        </div>
+
+      </div>
+
+      <!-- CARD 4 -->
+
+      <div class="product-card">
+
+        <img
+          src="images/coffee4.png"
+          alt="Cherry Espresso"
+        >
+
+        <div class="product-info">
+
+          <h3>Cherry Espresso</h3>
+
+          <p>
+            Rich cherry espresso with deep roasted coffee notes.
+          </p>
+
+          <button>
+            Taste It
+          </button>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- ========================= -->
+  <!-- FEATURES -->
+  <!-- ========================= -->
+
+  <section class="features">
+
+    <div class="section-title">
+
+      <h2>
+        Why Choose TeaHop?
+      </h2>
+
+      <p>
+        Crafted for modern coffee lovers.
+      </p>
+
+    </div>
+
+    <div class="feature-container">
+
+      <!-- FEATURE -->
+
+      <div class="feature-card">
+
+        <i class="fa-solid fa-leaf"></i>
+
+        <h3>
+          Organic Ingredients
+        </h3>
+
+        <p>
+          Premium ethically sourced ingredients.
+        </p>
+
+      </div>
+
+      <!-- FEATURE -->
+
+      <div class="feature-card">
+
+        <i class="fa-solid fa-truck-fast"></i>
+
+        <h3>
+          Fast Delivery
+        </h3>
+
+        <p>
+          Fresh cold brews delivered instantly.
+        </p>
+
+      </div>
+
+      <!-- FEATURE -->
+
+      <div class="feature-card">
+
+        <i class="fa-solid fa-mug-hot"></i>
+
+        <h3>
+          Premium Taste
+        </h3>
+
+        <p>
+          Luxurious handcrafted signature flavours.
+        </p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- ========================= -->
+  <!-- FOOTER -->
+  <!-- ========================= -->
+
+  <footer class="footer">
+
+    <div class="footer-content">
+
+      <div class="footer-logo">
+
+        <span class="tea">Tea</span>
+        <span class="hop">Hop</span>
+
+      </div>
+
+      <div class="footer-links">
+
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms</a>
+        <a href="#">Contact</a>
+
+      </div>
+
+      <div class="social-icons">
+
+        <a href="#">
+          <i class="fa-brands fa-instagram"></i>
+        </a>
+
+        <a href="#">
+          <i class="fa-brands fa-x-twitter"></i>
+        </a>
+
+        <a href="#">
+          <i class="fa-brands fa-linkedin"></i>
+        </a>
+
+      </div>
+
+      <p class="copyright">
+
+        © 2026 TeaHop. All Rights Reserved.
+
+      </p>
+
+    </div>
+
+  </footer>
+
+  <!-- JS -->
+
+  <script src="script.js"></script>
+
+</body>
+</html>
